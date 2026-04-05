@@ -26,8 +26,8 @@ Tools       Git · GitHub Actions · Notion · Obsidian
 ### Stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Fujita0113&show_icons=true&theme=nord&hide_border=true&hide_title=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fujita0113&layout=compact&theme=nord&hide_border=true&hide_title=true&langs_count=6" />
+  <img height="160" src="https://github-readme-stats-phi-ashy.vercel.app/api?username=Fujita0113&show_icons=true&theme=nord&hide_border=true&hide_title=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats-phi-ashy.vercel.app/api/top-langs/?username=Fujita0113&layout=compact&theme=nord&hide_border=true&hide_title=true&langs_count=6" />
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fujita0113&theme=nord&hide_border=true&area=true&height=250" width="100%" />
